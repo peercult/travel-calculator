@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Travel Calculator</h1>
+
+    <div class="tabs">
+      <button class="tab active" data-mode="standard">Standard</button>
+      <button class="tab" data-mode="hotels">Hotels</button>
+      <button class="tab" data-mode="transport">Transport</button>
+    </div>
+
+    <!-- Standard -->
+    <section id="standard" class="panel">
+      <label>Base cost (₹) <input type="number" id="s-base" min="0"></label>
+      <label>People <input type="number" id="s-people" min="1" value="1"></label>
+    </section>
+
+    <!-- Hotels -->
+    <section id="hotels" class="panel hidden">
+      <label>Rate per room per night (₹) <input type="number" id="h-rate" min="0"></label>
+      <label>Rooms <input type="number" id="h-rooms" min="1" value="1"></label>
+      <label>Nights <input type="number" id="h-nights" min="1" value="1"></label>
+    </section>
+
+    <!-- Transport -->
+    <section id="transport" class="panel hidden">
+      <label>Rate per day (₹) <input type="number" id="t-rate" min="0"></label>
+      <label>Days <input type="number" id="t-days" min="1" value="1"></label>
+    </section>
+
+    <label>Markup (%) <input type="number" id="markup" min="0" value="10"></label>
+
+    <button id="calc">Calculate</button>
+
+    <div id="result" class="result"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
